@@ -1,3 +1,5 @@
+## AI Search Provider Pinecone
+
 Store AI Search embeddings in an existing Pinecone index and retrieve similar content for Backdrop search. Each Search API index uses its own namespace.
 
 ## Requirements and setup
